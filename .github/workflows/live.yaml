@@ -2,6 +2,7 @@ name: live
 on:
   schedule:
     - cron: "15 13 * * *"
+    - cron: "00 00 * * *"
   workflow_dispatch:
 permissions:
   contents: write

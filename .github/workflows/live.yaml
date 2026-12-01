@@ -24,6 +24,7 @@ jobs:
         env:
           ENTSOE_TOKEN: ${{ secrets.ENTSOE_TOKEN }}
       - run: python live.py
+      - run: python evaluate.py
       - name: Spara resultat
         if: always()
         run: |

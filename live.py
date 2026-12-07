@@ -179,7 +179,8 @@ print(f"Senaste {RECENT_DAYS} d: modell MAE {recent['err'].abs().mean():.1f}, "
 # ---------- modell B: all data, prognos ----------
 trB = known[known["ts"] < today0]
 mB = lgb.LGBMRegressor(**params).fit(trB[feats], trB["y"] - trB["base"])
-liv = df[(df["T"] == today0) & (df["ts"] >= today0 + 2 * D)].copy()
+liv = df[((df["T"] == today0) & (df["ts"] >= today0 + 2 * D)) |
+         ((df["lead"] == 2) & (df["ts"] >= today0) & (df["ts"] < today0 + 2 * D))].copy()
 if liv.empty:
     raise SystemExit("Inga rader att prognostisera")
 liv["pred"] = liv["base"] + mB.predict(liv[feats]) - LAMBDA * bias_hat
@@ -268,9 +269,9 @@ GROUPS = {
     "temperatur": ["temp_sthlm"],
     "kärnkraft": ["nuc24", "nuc168", "nuc_chg"],
     "norska magasin": ["hydro_anom"],
-    "senaste veckornas prisnivå": ["mean24", "mean168", "dev24", "dev168",
-                                   "de_mean24", "de_mean168", "spread24", "spread168", "de_w1"],
-    "mönster från tidigare veckor": ["p_w1", "p_w2", "p_w3", "p_w4", "daily7"],
+    "prisnivå och mönster från senaste veckorna": [
+        "mean24", "mean168", "dev24", "dev168", "de_mean24", "de_mean168",
+        "spread24", "spread168", "de_w1", "p_w1", "p_w2", "p_w3", "p_w4", "daily7"],
     "tid på dygnet och veckan": ["hour", "dow", "lead"],
 }
 fg = {}

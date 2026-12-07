@@ -65,7 +65,7 @@ def model_sentence(day):
     if not e:
         return None
     items = sorted(((abs(v), g, v) for g, v in e["groups"].items() if abs(v) >= 2), reverse=True)[:3]
-    s = f"Normalnivå för timmarna (4-veckorssnitt): {e['base_ore']:.0f} öre."
+    s = f"Modellen utgår från normalnivån för timmarna (4-veckorssnitt): {e['base_ore']:.0f} öre."
     if items:
         s += " Modellens största justeringar: " + ", ".join(
             f"{g} {'höjer' if v > 0 else 'sänker'} {abs(v):.0f} öre" for _, g, v in items) + "."
@@ -123,9 +123,8 @@ for day in sorted(wins):
     lines = [describe(day)]
     ws = weather_sentences(day)
     if ws:
-        t = "; ".join(ws)
-        lines.append(t[0].upper() + t[1:] + ".")
-    ms = model_sentence(day)
+        lines.append("Väder mot dagen innan: " + "; ".join(ws) + ".")
+    ms = model_sentence(day) if wins[day]["snitt"]["status"] != "Nord Pool" else None
     if ms:
         lines.append(ms)
     lines += nuclear_sentences(day, outs)

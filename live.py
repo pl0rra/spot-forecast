@@ -259,6 +259,53 @@ def day_windows(times, vals, kn):
     return res
 
 wins = day_windows(times, prices, kn)
+# ---------- förklaringsdata ----------
+GROUPS = {
+    "vind i SE3": ["wind_se3"],
+    "vind i norra Sverige": ["wind_se_north"],
+    "vind i Danmark": ["wind_dk"],
+    "vind i Tyskland": ["wind_de"],
+    "temperatur": ["temp_sthlm"],
+    "kärnkraft": ["nuc24", "nuc168", "nuc_chg"],
+    "norska magasin": ["hydro_anom"],
+    "senaste veckornas prisnivå": ["mean24", "mean168", "dev24", "dev168",
+                                   "de_mean24", "de_mean168", "spread24", "spread168", "de_w1"],
+    "mönster från tidigare veckor": ["p_w1", "p_w2", "p_w3", "p_w4", "daily7"],
+    "tid på dygnet och veckan": ["hour", "dow", "lead"],
+}
+fg = {}
+for g, names in GROUPS.items():
+    for nme in names:
+        fg[nme] = g
+        fg[nme + "_m24"] = g
+
+C = mB.predict(liv[feats], pred_contrib=True)
+gsum = defaultdict(lambda: np.zeros(len(liv)))
+for j, f in enumerate(feats):
+    gsum[fg.get(f, "övrigt")] += C[:, j]
+dayl = (pd.to_datetime(liv["ts"], unit="s", utc=True).dt.tz_convert("Europe/Stockholm")
+        .dt.date.astype(str).to_numpy())
+base_arr = liv["base"].to_numpy()
+expl = {}
+for day in sorted(set(dayl)):
+    sel = np.where(dayl == day)[0]
+    if len(sel) < 12:
+        continue
+    expl[day] = {
+        "base_ore": round(ore(float(base_arr[sel].mean())), 1),
+        "bias_ore": round(ore(-LAMBDA * bias_hat), 1),
+        "groups": {g: round(ore(float(a[sel].mean())), 1) for g, a in gsum.items()},
+    }
+
+def daily_mean(series):
+    d = defaultdict(list)
+    for t, v in series.items():
+        d[dt.datetime.fromtimestamp(t, UTC).astimezone(SE).date().isoformat()].append(v)
+    return {k: round(sum(v) / len(v), 1) for k, v in d.items() if len(v) >= 20}
+
+with open("explain_data.json", "w") as f:
+    json.dump({"rate": round(RATE, 4), "days": expl,
+               "weather": {name: daily_mean(live.get(name, {})) for name in WX}}, f)
 
 out = {"generated": now.isoformat(timespec="seconds"), "zone": "SE3", "unit": "EUR/MWh",
        "method": f"lgbm_residual_bias{LAMBDA}", "bias_hat": round(bias_hat, 1),

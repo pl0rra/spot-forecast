@@ -3,233 +3,245 @@ VERSION:2.0
 PRODID:-//spot-forecast//SE3//SV
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:snitt-2026-12-27@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Snitt 1 öre/kWh (Nord Pool)
-DESCRIPTION:Söndag 27/12: snitt 1 öre/kWh\, lägst -4 öre (00–03)\, 
- högst 7 öre (17–20) (Nord Pool).\nObs: planerade kärnkraftsstopp an
- vänds inte som indata i modellen.
-END:VEVENT
-BEGIN:VEVENT
-UID:billigast-2026-12-27@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20261226T230000Z
-DTEND:20261227T020000Z
-SUMMARY:Billigast 00–03 -4 öre (Nord Pool)
-END:VEVENT
-BEGIN:VEVENT
-UID:dyrast-2026-12-27@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20261227T160000Z
-DTEND:20261227T190000Z
-SUMMARY:Dyrast 17–20 7 öre (Nord Pool)
-END:VEVENT
-BEGIN:VEVENT
 UID:snitt-2026-12-28@spot-forecast
-DTSTAMP:20261227T183524Z
+DTSTAMP:20261228T035726Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Snitt 18 öre/kWh (Nord Pool)
 DESCRIPTION:Måndag 28/12: snitt 18 öre/kWh\, lägst 2 öre (01–04)\, 
- högst 33 öre (15–18) (Nord Pool). Snittet är 1740 % högre än dage
- n innan.\nVäder mot dagen innan: vinden i Danmark väntas bli 34 % star
- kare än dagen innan (11.3 → 15.1 m/s).\nObs: planerade kärnkraftssto
- pp används inte som indata i modellen.
+ högst 33 öre (15–18) (Nord Pool).\nVäder mot dagen innan: vinden i 
+ Danmark väntas bli 29 % starkare än dagen innan (11.4 → 14.7 m/s).\n
+ Obs: planerade kärnkraftsstopp används inte som indata i modellen.
 END:VEVENT
 BEGIN:VEVENT
 UID:billigast-2026-12-28@spot-forecast
-DTSTAMP:20261227T183524Z
+DTSTAMP:20261228T035726Z
 DTSTART:20261228T000000Z
 DTEND:20261228T030000Z
 SUMMARY:Billigast 01–04 2 öre (Nord Pool)
 END:VEVENT
 BEGIN:VEVENT
 UID:dyrast-2026-12-28@spot-forecast
-DTSTAMP:20261227T183524Z
+DTSTAMP:20261228T035726Z
 DTSTART:20261228T140000Z
 DTEND:20261228T170000Z
 SUMMARY:Dyrast 15–18 33 öre (Nord Pool)
 END:VEVENT
 BEGIN:VEVENT
 UID:snitt-2026-12-29@spot-forecast
-DTSTAMP:20261227T183524Z
+DTSTAMP:20261228T035726Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:Snitt ≈ 50 öre/kWh (prognos)
-DESCRIPTION:Tisdag 29/12: snitt 50 öre/kWh\, lägst 11 öre (01–04)\, 
- högst 76 öre (16–19) (prognos). Snittet är 170 % högre än dagen i
- nnan.\nVäder mot dagen innan: vinden i norra Sverige väntas bli 41 % s
- vagare än dagen innan (5.8 → 3.4 m/s).\nModellen utgår från normaln
+SUMMARY:Snitt ≈ 22 öre/kWh (prognos)
+DESCRIPTION:Tisdag 29/12: snitt 22 öre/kWh\, lägst -12 öre (00–03)\,
+  högst 50 öre (17–20) (prognos). Snittet är 22 % högre än dagen i
+ nnan.\nVäder mot dagen innan: vinden i norra Sverige väntas bli 37 % s
+ vagare än dagen innan (6.8 → 4.3 m/s).\nModellen utgår från normaln
  ivån för timmarna (4-veckorssnitt): 152 öre. Modellens största juste
- ringar: prisnivå och mönster från senaste veckorna sänker 50 öre\, 
- vind i SE3 sänker 29 öre\, vind i Tyskland sänker 10 öre. Prognosen 
- sänks dessutom 18 öre för att korrigera för senaste veckornas fel.\n
+ ringar: prisnivå och mönster från senaste veckorna sänker 59 öre\, 
+ vind i SE3 sänker 31 öre\, vind i Tyskland sänker 10 öre. Prognosen 
+ sänks dessutom 27 öre för att korrigera för senaste veckornas fel.\n
  Obs: planerade kärnkraftsstopp används inte som indata i modellen.
 END:VEVENT
 BEGIN:VEVENT
 UID:billigast-2026-12-29@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20261229T000000Z
-DTEND:20261229T030000Z
-SUMMARY:Billigast 01–04 ≈ 11 öre (prognos)
+DTSTAMP:20261228T035726Z
+DTSTART:20261228T230000Z
+DTEND:20261229T020000Z
+SUMMARY:Billigast 00–03 ≈ -12 öre (prognos)
 END:VEVENT
 BEGIN:VEVENT
 UID:dyrast-2026-12-29@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20261229T150000Z
-DTEND:20261229T180000Z
-SUMMARY:Dyrast 16–19 ≈ 76 öre (prognos)
+DTSTAMP:20261228T035726Z
+DTSTART:20261229T160000Z
+DTEND:20261229T190000Z
+SUMMARY:Dyrast 17–20 ≈ 50 öre (prognos)
 END:VEVENT
 BEGIN:VEVENT
 UID:snitt-2026-12-30@spot-forecast
-DTSTAMP:20261227T183524Z
+DTSTAMP:20261228T035726Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:Snitt ≈ 61 öre/kWh (prognos)
-DESCRIPTION:Onsdag 30/12: snitt 61 öre/kWh\, lägst 33 öre (01–04)\, 
- högst 86 öre (08–11) (prognos). Snittet är 23 % högre än dagen in
- nan.\nModellen utgår från normalnivån för timmarna (4-veckorssnitt):
-  151 öre. Modellens största justeringar: prisnivå och mönster från 
- senaste veckorna sänker 54 öre\, vind i SE3 sänker 19 öre\, vind i n
- orra Sverige höjer 10 öre. Prognosen sänks dessutom 18 öre för att 
+SUMMARY:Snitt ≈ 66 öre/kWh (prognos)
+DESCRIPTION:Onsdag 30/12: snitt 66 öre/kWh\, lägst 25 öre (00–03)\, 
+ högst 92 öre (09–12) (prognos). Snittet är 196 % högre än dagen i
+ nnan.\nVäder mot dagen innan: vinden i SE3 väntas bli 34 % svagare än
+  dagen innan (10.8 → 7.1 m/s)\; vinden i Danmark väntas bli 31 % svag
+ are än dagen innan (12.2 → 8.4 m/s)\; vinden i norra Sverige väntas 
+ bli 28 % svagare än dagen innan (4.3 → 3.1 m/s).\nModellen utgår fr
+ ån normalnivån för timmarna (4-veckorssnitt): 151 öre. Modellens st
+ örsta justeringar: prisnivå och mönster från senaste veckorna sänke
+ r 58 öre\, vind i norra Sverige höjer 13 öre\, vind i Tyskland sänke
+ r 8 öre. Prognosen sänks dessutom 27 öre för att korrigera för sena
+ ste veckornas fel.\nObs: planerade kärnkraftsstopp används inte som in
+ data i modellen.
+END:VEVENT
+BEGIN:VEVENT
+UID:billigast-2026-12-30@spot-forecast
+DTSTAMP:20261228T035726Z
+DTSTART:20261229T230000Z
+DTEND:20261230T020000Z
+SUMMARY:Billigast 00–03 ≈ 25 öre (prognos)
+END:VEVENT
+BEGIN:VEVENT
+UID:dyrast-2026-12-30@spot-forecast
+DTSTAMP:20261228T035726Z
+DTSTART:20261230T080000Z
+DTEND:20261230T110000Z
+SUMMARY:Dyrast 09–12 ≈ 92 öre (prognos)
+END:VEVENT
+BEGIN:VEVENT
+UID:snitt-2026-12-31@spot-forecast
+DTSTAMP:20261228T035726Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Snitt ≈ 66 öre/kWh (prognos)
+DESCRIPTION:Torsdag 31/12: snitt 66 öre/kWh\, lägst 46 öre (02–05)\,
+  högst 83 öre (15–18) (prognos).\nVäder mot dagen innan: vinden i n
+ orra Sverige väntas bli 26 % starkare än dagen innan (3.1 → 3.9 m/s)
+ .\nModellen utgår från normalnivån för timmarna (4-veckorssnitt): 15
+ 3 öre. Modellens största justeringar: prisnivå och mönster från sen
+ aste veckorna sänker 65 öre\, vind i norra Sverige höjer 10 öre\, vi
+ nd i Danmark sänker 5 öre. Prognosen sänks dessutom 27 öre för att 
  korrigera för senaste veckornas fel.\nObs: planerade kärnkraftsstopp a
  nvänds inte som indata i modellen.
 END:VEVENT
 BEGIN:VEVENT
-UID:billigast-2026-12-30@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20261230T000000Z
-DTEND:20261230T030000Z
-SUMMARY:Billigast 01–04 ≈ 33 öre (prognos)
-END:VEVENT
-BEGIN:VEVENT
-UID:dyrast-2026-12-30@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20261230T070000Z
-DTEND:20261230T100000Z
-SUMMARY:Dyrast 08–11 ≈ 86 öre (prognos)
-END:VEVENT
-BEGIN:VEVENT
-UID:snitt-2026-12-31@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Snitt ≈ 84 öre/kWh (prognos)
-DESCRIPTION:Torsdag 31/12: snitt 84 öre/kWh\, lägst 40 öre (02–05)\,
-  högst 116 öre (17–20) (prognos). Snittet är 37 % högre än dagen 
- innan.\nVäder mot dagen innan: vinden i norra Sverige väntas bli 62 % 
- starkare än dagen innan (2.9 → 4.7 m/s)\; vinden i SE3 väntas bli 25
-  % svagare än dagen innan (8.8 → 6.6 m/s).\nModellen utgår från nor
- malnivån för timmarna (4-veckorssnitt): 153 öre. Modellens största j
- usteringar: prisnivå och mönster från senaste veckorna sänker 59 ör
- e\, vind i norra Sverige höjer 8 öre\, vind i Tyskland sänker 6 öre.
-  Prognosen sänks dessutom 18 öre för att korrigera för senaste vecko
- rnas fel.\nObs: planerade kärnkraftsstopp används inte som indata i mo
- dellen.
-END:VEVENT
-BEGIN:VEVENT
 UID:billigast-2026-12-31@spot-forecast
-DTSTAMP:20261227T183524Z
+DTSTAMP:20261228T035726Z
 DTSTART:20261231T010000Z
 DTEND:20261231T040000Z
-SUMMARY:Billigast 02–05 ≈ 40 öre (prognos)
+SUMMARY:Billigast 02–05 ≈ 46 öre (prognos)
 END:VEVENT
 BEGIN:VEVENT
 UID:dyrast-2026-12-31@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20261231T160000Z
-DTEND:20261231T190000Z
-SUMMARY:Dyrast 17–20 ≈ 116 öre (prognos)
+DTSTAMP:20261228T035726Z
+DTSTART:20261231T140000Z
+DTEND:20261231T170000Z
+SUMMARY:Dyrast 15–18 ≈ 83 öre (prognos)
 END:VEVENT
 BEGIN:VEVENT
 UID:snitt-2027-01-01@spot-forecast
-DTSTAMP:20261227T183524Z
+DTSTAMP:20261228T035726Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Snitt ≈ 119 öre/kWh (prognos)
-DESCRIPTION:Fredag 01/01: snitt 119 öre/kWh\, lägst 89 öre (02–05)\,
-  högst 158 öre (08–11) (prognos). Snittet är 41 % högre än dagen 
- innan.\nVäder mot dagen innan: vinden i Danmark väntas bli 55 % svagar
- e än dagen innan (8.0 → 3.6 m/s).\nModellen utgår från normalnivån
-  för timmarna (4-veckorssnitt): 183 öre. Modellens största justeringa
- r: prisnivå och mönster från senaste veckorna sänker 80 öre\, vind 
- i SE3 höjer 14 öre\, norska magasin höjer 9 öre. Prognosen sänks de
- ssutom 18 öre för att korrigera för senaste veckornas fel.\nObs: plan
- erade kärnkraftsstopp används inte som indata i modellen.
+SUMMARY:Snitt ≈ 70 öre/kWh (prognos)
+DESCRIPTION:Fredag 01/01: snitt 70 öre/kWh\, lägst 35 öre (04–07)\, 
+ högst 103 öre (16–19) (prognos). Snittet är 5 % högre än dagen in
+ nan.\nModellen utgår från normalnivån för timmarna (4-veckorssnitt):
+  183 öre. Modellens största justeringar: prisnivå och mönster från 
+ senaste veckorna sänker 82 öre\, vind i norra Sverige höjer 12 öre\,
+  vind i SE3 sänker 11 öre. Prognosen sänks dessutom 27 öre för att 
+ korrigera för senaste veckornas fel.\nObs: planerade kärnkraftsstopp a
+ nvänds inte som indata i modellen.
 END:VEVENT
 BEGIN:VEVENT
 UID:billigast-2027-01-01@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20270101T010000Z
-DTEND:20270101T040000Z
-SUMMARY:Billigast 02–05 ≈ 89 öre (prognos)
+DTSTAMP:20261228T035726Z
+DTSTART:20270101T030000Z
+DTEND:20270101T060000Z
+SUMMARY:Billigast 04–07 ≈ 35 öre (prognos)
 END:VEVENT
 BEGIN:VEVENT
 UID:dyrast-2027-01-01@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20270101T070000Z
-DTEND:20270101T100000Z
-SUMMARY:Dyrast 08–11 ≈ 158 öre (prognos)
+DTSTAMP:20261228T035726Z
+DTSTART:20270101T150000Z
+DTEND:20270101T180000Z
+SUMMARY:Dyrast 16–19 ≈ 103 öre (prognos)
 END:VEVENT
 BEGIN:VEVENT
 UID:snitt-2027-01-02@spot-forecast
-DTSTAMP:20261227T183524Z
+DTSTAMP:20261228T035726Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:Snitt ≈ 83 öre/kWh (prognos)
-DESCRIPTION:Lördag 02/01: snitt 83 öre/kWh\, lägst 64 öre (03–06)\,
-  högst 98 öre (17–20) (prognos). Snittet är 30 % lägre än dagen i
- nnan.\nVäder mot dagen innan: vinden i Danmark väntas bli 53 % svagare
-  än dagen innan (3.6 → 1.7 m/s).\nModellen utgår från normalnivån 
- för timmarna (4-veckorssnitt): 107 öre. Modellens största justeringar
- : prisnivå och mönster från senaste veckorna sänker 38 öre\, vind i
-  SE3 höjer 18 öre\, norska magasin höjer 11 öre. Prognosen sänks de
- ssutom 18 öre för att korrigera för senaste veckornas fel.\nObs: plan
- erade kärnkraftsstopp används inte som indata i modellen.
+SUMMARY:Snitt ≈ 77 öre/kWh (prognos)
+DESCRIPTION:Lördag 02/01: snitt 77 öre/kWh\, lägst 48 öre (02–05)\,
+  högst 106 öre (17–20) (prognos). Snittet är 11 % högre än dagen 
+ innan.\nVäder mot dagen innan: vinden i Danmark väntas bli 53 % svagar
+ e än dagen innan (7.8 → 3.7 m/s)\; vinden i SE3 väntas bli 26 % svag
+ are än dagen innan (7.7 → 5.7 m/s).\nModellen utgår från normalniv
+ ån för timmarna (4-veckorssnitt): 107 öre. Modellens största justeri
+ ngar: prisnivå och mönster från senaste veckorna sänker 34 öre\, vi
+ nd i norra Sverige höjer 14 öre\, vind i SE3 höjer 11 öre. Prognosen
+  sänks dessutom 27 öre för att korrigera för senaste veckornas fel.\
+ nObs: planerade kärnkraftsstopp används inte som indata i modellen.
 END:VEVENT
 BEGIN:VEVENT
 UID:billigast-2027-01-02@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20270102T020000Z
-DTEND:20270102T050000Z
-SUMMARY:Billigast 03–06 ≈ 64 öre (prognos)
+DTSTAMP:20261228T035726Z
+DTSTART:20270102T010000Z
+DTEND:20270102T040000Z
+SUMMARY:Billigast 02–05 ≈ 48 öre (prognos)
 END:VEVENT
 BEGIN:VEVENT
 UID:dyrast-2027-01-02@spot-forecast
-DTSTAMP:20261227T183524Z
+DTSTAMP:20261228T035726Z
 DTSTART:20270102T160000Z
 DTEND:20270102T190000Z
-SUMMARY:Dyrast 17–20 ≈ 98 öre (prognos)
+SUMMARY:Dyrast 17–20 ≈ 106 öre (prognos)
 END:VEVENT
 BEGIN:VEVENT
 UID:snitt-2027-01-03@spot-forecast
-DTSTAMP:20261227T183524Z
+DTSTAMP:20261228T035726Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:Snitt ≈ 100 öre/kWh (prognos)
-DESCRIPTION:Söndag 03/01: snitt 100 öre/kWh\, lägst 82 öre (03–06)\
- , högst 122 öre (15–18) (prognos). Snittet är 20 % högre än dagen
-  innan.\nModellen utgår från normalnivån för timmarna (4-veckorssnit
- t): 123 öre. Modellens största justeringar: prisnivå och mönster fr
- ån senaste veckorna sänker 44 öre\, temperatur höjer 20 öre\, vind 
- i SE3 höjer 16 öre. Prognosen sänks dessutom 18 öre för att korrige
- ra för senaste veckornas fel.\nObs: planerade kärnkraftsstopp används
-  inte som indata i modellen.
+SUMMARY:Snitt ≈ 103 öre/kWh (prognos)
+DESCRIPTION:Söndag 03/01: snitt 103 öre/kWh\, lägst 77 öre (21–00)\
+ , högst 119 öre (16–19) (prognos). Snittet är 33 % högre än dagen
+  innan.\nVäder mot dagen innan: vinden i norra Sverige väntas bli 29 %
+  svagare än dagen innan (2.8 → 2.0 m/s).\nModellen utgår från norma
+ lnivån för timmarna (4-veckorssnitt): 123 öre. Modellens största jus
+ teringar: prisnivå och mönster från senaste veckorna sänker 41 öre\
+ , vind i SE3 höjer 18 öre\, vind i norra Sverige höjer 14 öre. Progn
+ osen sänks dessutom 27 öre för att korrigera för senaste veckornas f
+ el.\nObs: planerade kärnkraftsstopp används inte som indata i modellen
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:billigast-2027-01-03@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20270103T020000Z
-DTEND:20270103T050000Z
-SUMMARY:Billigast 03–06 ≈ 82 öre (prognos)
+DTSTAMP:20261228T035726Z
+DTSTART:20270103T200000Z
+DTEND:20270103T230000Z
+SUMMARY:Billigast 21–00 ≈ 77 öre (prognos)
 END:VEVENT
 BEGIN:VEVENT
 UID:dyrast-2027-01-03@spot-forecast
-DTSTAMP:20261227T183524Z
-DTSTART:20270103T140000Z
-DTEND:20270103T170000Z
-SUMMARY:Dyrast 15–18 ≈ 122 öre (prognos)
+DTSTAMP:20261228T035726Z
+DTSTART:20270103T150000Z
+DTEND:20270103T180000Z
+SUMMARY:Dyrast 16–19 ≈ 119 öre (prognos)
+END:VEVENT
+BEGIN:VEVENT
+UID:snitt-2027-01-04@spot-forecast
+DTSTAMP:20261228T035726Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Snitt ≈ 90 öre/kWh (prognos)
+DESCRIPTION:Måndag 04/01: snitt 90 öre/kWh\, lägst 66 öre (00–03)\,
+  högst 117 öre (16–19) (prognos). Snittet är 13 % lägre än dagen 
+ innan.\nVäder mot dagen innan: vinden i norra Sverige väntas bli 190 %
+  starkare än dagen innan (2.0 → 5.8 m/s)\; vinden i Tyskland väntas 
+ bli 47 % svagare än dagen innan (9.4 → 5.0 m/s)\; vinden i SE3 vänta
+ s bli 46 % starkare än dagen innan (4.6 → 6.7 m/s).\nModellen utgår 
+ från normalnivån för timmarna (4-veckorssnitt): 154 öre. Modellens s
+ törsta justeringar: prisnivå och mönster från senaste veckorna sänk
+ er 71 öre\, temperatur höjer 18 öre\, vind i Danmark höjer 7 öre. P
+ rognosen sänks dessutom 27 öre för att korrigera för senaste veckorn
+ as fel.\nObs: planerade kärnkraftsstopp används inte som indata i mode
+ llen.
+END:VEVENT
+BEGIN:VEVENT
+UID:billigast-2027-01-04@spot-forecast
+DTSTAMP:20261228T035726Z
+DTSTART:20270103T230000Z
+DTEND:20270104T020000Z
+SUMMARY:Billigast 00–03 ≈ 66 öre (prognos)
+END:VEVENT
+BEGIN:VEVENT
+UID:dyrast-2027-01-04@spot-forecast
+DTSTAMP:20261228T035726Z
+DTSTART:20270104T150000Z
+DTEND:20270104T180000Z
+SUMMARY:Dyrast 16–19 ≈ 117 öre (prognos)
 END:VEVENT
 END:VCALENDAR
